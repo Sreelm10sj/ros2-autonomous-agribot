@@ -1,0 +1,11 @@
+# ROS 2 Build Files
+swarm_ws/build/
+swarm_ws/install/
+swarm_ws/log/
+
+# YOLO Heavy Weights
+!yolo_training/yolov8n.pt
+
+# Python Caches
+__pycache__/
+*.pyc
