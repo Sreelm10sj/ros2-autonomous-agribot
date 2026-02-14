@@ -1,0 +1,1042 @@
+<?xml version="1.0" ?>
+<sdf version="1.6">
+  <world name="agricultural_field">
+    <scene>
+      <ambient>0.8 0.8 0.8 1.0</ambient>
+      <background>0.7 0.7 0.7 1.0</background>
+      <shadows>false</shadows>
+    </scene>
+    <include>
+      <uri>model://sun</uri>
+    </include>
+    
+    <model name="dirt_ground">
+      <static>true</static>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>100 100</size>
+            </plane>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <cast_shadows>false</cast_shadows>
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>100 100</size>
+            </plane>
+          </geometry>
+          <material>
+            <ambient>0.35 0.24 0.13 1.0</ambient>
+            <diffuse>0.45 0.31 0.17 1.0</diffuse>
+            <specular>0.05 0.05 0.05 1.0</specular>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <include>
+      <name>crop_0</name>
+      <uri>model://sesame_crop</uri>
+      <pose>-0.03761207576585392 0.03199910074022612 0 0 0 2.2817694752201443</pose>
+    </include>
+    <include>
+      <name>crop_1</name>
+      <uri>model://sesame_crop</uri>
+      <pose>0.592988174538673 -0.0055369477977634945 0 0 0 1.2306716177542099</pose>
+    </include>
+    <include>
+      <name>crop_2</name>
+      <uri>model://sesame_crop</uri>
+      <pose>1.2230481643433033 0.037769035888754424 0 0 0 0.187132359046752</pose>
+    </include>
+    <include>
+      <name>weed_3</name>
+      <uri>model://invasive_weed</uri>
+      <pose>1.7942255473075062 -0.0013965156163765063 0 0 0 0.39133632057237927</pose>
+    </include>
+    <include>
+      <name>crop_4</name>
+      <uri>model://sesame_crop</uri>
+      <pose>2.3770356432885102 -0.0038709862754488095 0 0 0 2.4613625549336575</pose>
+    </include>
+    <include>
+      <name>crop_5</name>
+      <uri>model://sesame_crop</uri>
+      <pose>3.0460878227587407 -0.026707812806487066 0 0 0 0.6624208596581237</pose>
+    </include>
+    <include>
+      <name>crop_6</name>
+      <uri>model://sesame_crop</uri>
+      <pose>3.562158230548077 0.0445390471201421 0 0 0 2.908972683990971</pose>
+    </include>
+    <include>
+      <name>crop_7</name>
+      <uri>model://sesame_crop</uri>
+      <pose>4.186665580799431 0.015047860475775651 0 0 0 1.600530395735316</pose>
+    </include>
+    <include>
+      <name>weed_8</name>
+      <uri>model://invasive_weed</uri>
+      <pose>4.785174523144547 0.046955459800920585 0 0 0 1.7945347597513823</pose>
+    </include>
+    <include>
+      <name>weed_9</name>
+      <uri>model://invasive_weed</uri>
+      <pose>5.364302995240069 0.01772731851922349 0 0 0 0.5040667610974072</pose>
+    </include>
+    <include>
+      <name>crop_10</name>
+      <uri>model://sesame_crop</uri>
+      <pose>5.99041499805195 -0.013074731150814305 0 0 0 0.7895346691539528</pose>
+    </include>
+    <include>
+      <name>crop_11</name>
+      <uri>model://sesame_crop</uri>
+      <pose>6.550619939177457 -0.013836342334789219 0 0 0 0.3278535586523409</pose>
+    </include>
+    <include>
+      <name>crop_12</name>
+      <uri>model://sesame_crop</uri>
+      <pose>7.162564079939101 -0.04330926089268307 0 0 0 0.16823142508794592</pose>
+    </include>
+    <include>
+      <name>crop_13</name>
+      <uri>model://sesame_crop</uri>
+      <pose>7.814717844670721 -0.008127787849577808 0 0 0 1.6497239689060654</pose>
+    </include>
+    <include>
+      <name>crop_14</name>
+      <uri>model://sesame_crop</uri>
+      <pose>8.36777944339798 -0.030597120983672788 0 0 0 1.4582009774766402</pose>
+    </include>
+    <include>
+      <name>crop_15</name>
+      <uri>model://sesame_crop</uri>
+      <pose>8.980023204690074 0.03797611772584564 0 0 0 0.8259919101299089</pose>
+    </include>
+    <include>
+      <name>crop_16</name>
+      <uri>model://sesame_crop</uri>
+      <pose>9.612049119148647 -0.009444396196189142 0 0 0 0.06646607964780932</pose>
+    </include>
+    <include>
+      <name>crop_17</name>
+      <uri>model://sesame_crop</uri>
+      <pose>10.234482681876056 0.01481861955135061 0 0 0 2.1377973561438</pose>
+    </include>
+    <include>
+      <name>weed_18</name>
+      <uri>model://invasive_weed</uri>
+      <pose>10.807537066504448 -0.00849444119945588 0 0 0 2.881148751804886</pose>
+    </include>
+    <include>
+      <name>crop_19</name>
+      <uri>model://sesame_crop</uri>
+      <pose>11.441860405270706 -0.038176227254052855 0 0 0 2.9621177123522293</pose>
+    </include>
+    <include>
+      <name>crop_20</name>
+      <uri>model://sesame_crop</uri>
+      <pose>-0.012736880968452602 1.511765727227444 0 0 0 0.9723272316227163</pose>
+    </include>
+    <include>
+      <name>crop_21</name>
+      <uri>model://sesame_crop</uri>
+      <pose>0.554779086118911 1.499867524607542 0 0 0 2.716233769577381</pose>
+    </include>
+    <include>
+      <name>crop_22</name>
+      <uri>model://sesame_crop</uri>
+      <pose>1.1555214260437592 1.5276605586770546 0 0 0 3.001858977328471</pose>
+    </include>
+    <include>
+      <name>weed_23</name>
+      <uri>model://invasive_weed</uri>
+      <pose>1.8454881925930415 1.4919052127871015 0 0 0 1.06202464771776</pose>
+    </include>
+    <include>
+      <name>crop_24</name>
+      <uri>model://sesame_crop</uri>
+      <pose>2.3537186800947913 1.5168716825730821 0 0 0 2.519536903497022</pose>
+    </include>
+    <include>
+      <name>crop_25</name>
+      <uri>model://sesame_crop</uri>
+      <pose>3.0488325994081227 1.4750711491106863 0 0 0 2.1780046233332837</pose>
+    </include>
+    <include>
+      <name>weed_26</name>
+      <uri>model://invasive_weed</uri>
+      <pose>3.6173605313700676 1.4969890344965213 0 0 0 2.165680872324839</pose>
+    </include>
+    <include>
+      <name>crop_27</name>
+      <uri>model://sesame_crop</uri>
+      <pose>4.165957431677974 1.4686449594299213 0 0 0 0.33848745399420954</pose>
+    </include>
+    <include>
+      <name>weed_28</name>
+      <uri>model://invasive_weed</uri>
+      <pose>4.829220763275652 1.4520222585091196 0 0 0 1.4957520040230288</pose>
+    </include>
+    <include>
+      <name>crop_29</name>
+      <uri>model://sesame_crop</uri>
+      <pose>5.354363946153653 1.5200896707325406 0 0 0 0.6872109687527994</pose>
+    </include>
+    <include>
+      <name>crop_30</name>
+      <uri>model://sesame_crop</uri>
+      <pose>6.0335897793189 1.456382072317893 0 0 0 2.704402593536284</pose>
+    </include>
+    <include>
+      <name>crop_31</name>
+      <uri>model://sesame_crop</uri>
+      <pose>6.561972599060611 1.4534631240379978 0 0 0 1.1013083748590176</pose>
+    </include>
+    <include>
+      <name>crop_32</name>
+      <uri>model://sesame_crop</uri>
+      <pose>7.203728537811948 1.4822077845233772 0 0 0 2.8196905925268156</pose>
+    </include>
+    <include>
+      <name>crop_33</name>
+      <uri>model://sesame_crop</uri>
+      <pose>7.770701284169509 1.5333550528052355 0 0 0 2.6876559446245323</pose>
+    </include>
+    <include>
+      <name>crop_34</name>
+      <uri>model://sesame_crop</uri>
+      <pose>8.41551664780192 1.5366008056918228 0 0 0 0.6957713304453241</pose>
+    </include>
+    <include>
+      <name>weed_35</name>
+      <uri>model://invasive_weed</uri>
+      <pose>8.961438180467285 1.5393983748595312 0 0 0 2.1407328852890464</pose>
+    </include>
+    <include>
+      <name>crop_36</name>
+      <uri>model://sesame_crop</uri>
+      <pose>9.621946447003781 1.510466794532273 0 0 0 0.9900697098671387</pose>
+    </include>
+    <include>
+      <name>weed_37</name>
+      <uri>model://invasive_weed</uri>
+      <pose>10.224741921646668 1.453680893454726 0 0 0 0.569568288912412</pose>
+    </include>
+    <include>
+      <name>crop_38</name>
+      <uri>model://sesame_crop</uri>
+      <pose>10.796867791770257 1.519937492259672 0 0 0 0.9280663755860561</pose>
+    </include>
+    <include>
+      <name>weed_39</name>
+      <uri>model://invasive_weed</uri>
+      <pose>11.391720570461128 1.4891023722853018 0 0 0 1.0974136226972724</pose>
+    </include>
+    <include>
+      <name>crop_40</name>
+      <uri>model://sesame_crop</uri>
+      <pose>0.046632502912597504 3.0120158728513142 0 0 0 0.9105593186295989</pose>
+    </include>
+    <include>
+      <name>crop_41</name>
+      <uri>model://sesame_crop</uri>
+      <pose>0.6252514931686374 3.000122095431589 0 0 0 2.108925796821368</pose>
+    </include>
+    <include>
+      <name>weed_42</name>
+      <uri>model://invasive_weed</uri>
+      <pose>1.2051929254921545 2.956134263883847 0 0 0 0.1451694828797402</pose>
+    </include>
+    <include>
+      <name>crop_43</name>
+      <uri>model://sesame_crop</uri>
+      <pose>1.8408301893575274 3.0213659618556337 0 0 0 2.0657163686055053</pose>
+    </include>
+    <include>
+      <name>crop_44</name>
+      <uri>model://sesame_crop</uri>
+      <pose>2.360635233334947 2.9786235631176523 0 0 0 3.103188036126934</pose>
+    </include>
+    <include>
+      <name>weed_45</name>
+      <uri>model://invasive_weed</uri>
+      <pose>2.972580616175435 3.0442096959744864 0 0 0 1.4945510716803756</pose>
+    </include>
+    <include>
+      <name>crop_46</name>
+      <uri>model://sesame_crop</uri>
+      <pose>3.553684081324453 3.002081306179662 0 0 0 2.613300802978335</pose>
+    </include>
+    <include>
+      <name>weed_47</name>
+      <uri>model://invasive_weed</uri>
+      <pose>4.236808043556667 2.9832603442363634 0 0 0 1.1098429293024883</pose>
+    </include>
+    <include>
+      <name>crop_48</name>
+      <uri>model://sesame_crop</uri>
+      <pose>4.76815470040544 2.959661541390536 0 0 0 0.11656238328870303</pose>
+    </include>
+    <include>
+      <name>crop_49</name>
+      <uri>model://sesame_crop</uri>
+      <pose>5.383320012961661 3.039152105078824 0 0 0 1.2739047003564061</pose>
+    </include>
+    <include>
+      <name>crop_50</name>
+      <uri>model://sesame_crop</uri>
+      <pose>5.983502514369028 2.992619853538761 0 0 0 1.0026268384420514</pose>
+    </include>
+    <include>
+      <name>crop_51</name>
+      <uri>model://sesame_crop</uri>
+      <pose>6.598263294533632 2.962456735671225 0 0 0 1.4451084344049265</pose>
+    </include>
+    <include>
+      <name>weed_52</name>
+      <uri>model://invasive_weed</uri>
+      <pose>7.1526931989644265 3.0384956292583336 0 0 0 1.9568731826915153</pose>
+    </include>
+    <include>
+      <name>crop_53</name>
+      <uri>model://sesame_crop</uri>
+      <pose>7.790194199843863 2.9612692688111153 0 0 0 2.8400146215703495</pose>
+    </include>
+    <include>
+      <name>crop_54</name>
+      <uri>model://sesame_crop</uri>
+      <pose>8.404689287462904 3.00254119255056 0 0 0 1.2249364896078614</pose>
+    </include>
+    <include>
+      <name>weed_55</name>
+      <uri>model://invasive_weed</uri>
+      <pose>9.048252685530073 3.00461876141459 0 0 0 0.4093158116935793</pose>
+    </include>
+    <include>
+      <name>crop_56</name>
+      <uri>model://sesame_crop</uri>
+      <pose>9.596768721565597 3.008706685626397 0 0 0 0.5045609958666369</pose>
+    </include>
+    <include>
+      <name>crop_57</name>
+      <uri>model://sesame_crop</uri>
+      <pose>10.193128470760573 2.973193616116242 0 0 0 1.087934765650265</pose>
+    </include>
+    <include>
+      <name>crop_58</name>
+      <uri>model://sesame_crop</uri>
+      <pose>10.76911168002353 2.951310051800754 0 0 0 2.676086377121451</pose>
+    </include>
+    <include>
+      <name>weed_59</name>
+      <uri>model://invasive_weed</uri>
+      <pose>11.38401559251326 2.957415750498952 0 0 0 0.501152924488056</pose>
+    </include>
+    <include>
+      <name>crop_60</name>
+      <uri>model://sesame_crop</uri>
+      <pose>-0.019746249119197413 4.490495774064607 0 0 0 2.519090862265852</pose>
+    </include>
+    <include>
+      <name>crop_61</name>
+      <uri>model://sesame_crop</uri>
+      <pose>0.6438846062702018 4.4979818068476805 0 0 0 1.1992325607924106</pose>
+    </include>
+    <include>
+      <name>crop_62</name>
+      <uri>model://sesame_crop</uri>
+      <pose>1.2083127979284554 4.525881153078061 0 0 0 1.3736101120544861</pose>
+    </include>
+    <include>
+      <name>crop_63</name>
+      <uri>model://sesame_crop</uri>
+      <pose>1.7727325532992464 4.453076261725385 0 0 0 2.000772091547224</pose>
+    </include>
+    <include>
+      <name>crop_64</name>
+      <uri>model://sesame_crop</uri>
+      <pose>2.4169576302772087 4.450844309086549 0 0 0 1.4227110217465848</pose>
+    </include>
+    <include>
+      <name>weed_65</name>
+      <uri>model://invasive_weed</uri>
+      <pose>2.986699190204696 4.466445457228002 0 0 0 2.581684923974232</pose>
+    </include>
+    <include>
+      <name>crop_66</name>
+      <uri>model://sesame_crop</uri>
+      <pose>3.5965232121440693 4.489580634076424 0 0 0 2.511186514242737</pose>
+    </include>
+    <include>
+      <name>crop_67</name>
+      <uri>model://sesame_crop</uri>
+      <pose>4.218922541087849 4.501083849566218 0 0 0 2.9810667266616613</pose>
+    </include>
+    <include>
+      <name>weed_68</name>
+      <uri>model://invasive_weed</uri>
+      <pose>4.822291040289365 4.548608847224999 0 0 0 0.7826617228665467</pose>
+    </include>
+    <include>
+      <name>crop_69</name>
+      <uri>model://sesame_crop</uri>
+      <pose>5.38620567759952 4.515822938930501 0 0 0 2.3994110809377696</pose>
+    </include>
+    <include>
+      <name>crop_70</name>
+      <uri>model://sesame_crop</uri>
+      <pose>5.95117642108756 4.498662505063995 0 0 0 0.6351979840189362</pose>
+    </include>
+    <include>
+      <name>crop_71</name>
+      <uri>model://sesame_crop</uri>
+      <pose>6.558105623821412 4.486850254170095 0 0 0 0.8287741509006415</pose>
+    </include>
+    <include>
+      <name>crop_72</name>
+      <uri>model://sesame_crop</uri>
+      <pose>7.245385245023254 4.536578838581258 0 0 0 1.4330245107266801</pose>
+    </include>
+    <include>
+      <name>crop_73</name>
+      <uri>model://sesame_crop</uri>
+      <pose>7.759659390069994 4.500873273625558 0 0 0 0.8984689683328214</pose>
+    </include>
+    <include>
+      <name>crop_74</name>
+      <uri>model://sesame_crop</uri>
+      <pose>8.420015783506004 4.504167417028441 0 0 0 0.65432204705904</pose>
+    </include>
+    <include>
+      <name>crop_75</name>
+      <uri>model://sesame_crop</uri>
+      <pose>9.010410242993228 4.4916924023105596 0 0 0 0.20420109414302773</pose>
+    </include>
+    <include>
+      <name>crop_76</name>
+      <uri>model://sesame_crop</uri>
+      <pose>9.62629261343456 4.509772111948984 0 0 0 0.6410418765600948</pose>
+    </include>
+    <include>
+      <name>crop_77</name>
+      <uri>model://sesame_crop</uri>
+      <pose>10.161193875017897 4.507246852447605 0 0 0 0.6598908265673313</pose>
+    </include>
+    <include>
+      <name>crop_78</name>
+      <uri>model://sesame_crop</uri>
+      <pose>10.809949669333777 4.522580353934538 0 0 0 0.7942252989991988</pose>
+    </include>
+    <include>
+      <name>weed_79</name>
+      <uri>model://invasive_weed</uri>
+      <pose>11.384887236153 4.468781453359623 0 0 0 1.3966897731435197</pose>
+    </include>
+    <include>
+      <name>crop_80</name>
+      <uri>model://sesame_crop</uri>
+      <pose>0.04090812290748329 6.035320093226473 0 0 0 2.3838908106662715</pose>
+    </include>
+    <include>
+      <name>crop_81</name>
+      <uri>model://sesame_crop</uri>
+      <pose>0.5914579553777078 6.001793743286645 0 0 0 0.22626849156876105</pose>
+    </include>
+    <include>
+      <name>crop_82</name>
+      <uri>model://sesame_crop</uri>
+      <pose>1.1756233958986229 5.977521474856252 0 0 0 2.606134019785485</pose>
+    </include>
+    <include>
+      <name>crop_83</name>
+      <uri>model://sesame_crop</uri>
+      <pose>1.835620420494735 5.954345629790708 0 0 0 1.421350412806683</pose>
+    </include>
+    <include>
+      <name>crop_84</name>
+      <uri>model://sesame_crop</uri>
+      <pose>2.3964239952989113 6.04081520381616 0 0 0 0.6687706243938834</pose>
+    </include>
+    <include>
+      <name>weed_85</name>
+      <uri>model://invasive_weed</uri>
+      <pose>3.025481697245505 5.956114353916945 0 0 0 2.1989743923392626</pose>
+    </include>
+    <include>
+      <name>crop_86</name>
+      <uri>model://sesame_crop</uri>
+      <pose>3.5988132927484098 6.032739629056258 0 0 0 2.6102598876329286</pose>
+    </include>
+    <include>
+      <name>crop_87</name>
+      <uri>model://sesame_crop</uri>
+      <pose>4.201178244947488 5.962686078774901 0 0 0 2.5431144519363937</pose>
+    </include>
+    <include>
+      <name>crop_88</name>
+      <uri>model://sesame_crop</uri>
+      <pose>4.817391845284977 5.968518421371651 0 0 0 0.005761290111419575</pose>
+    </include>
+    <include>
+      <name>crop_89</name>
+      <uri>model://sesame_crop</uri>
+      <pose>5.356935149895985 5.98939429400303 0 0 0 2.9256927897103555</pose>
+    </include>
+    <include>
+      <name>weed_90</name>
+      <uri>model://invasive_weed</uri>
+      <pose>5.969784202137359 5.951931194076593 0 0 0 0.9777162202904157</pose>
+    </include>
+    <include>
+      <name>crop_91</name>
+      <uri>model://sesame_crop</uri>
+      <pose>6.575417178265512 6.021505041577705 0 0 0 1.627591214282691</pose>
+    </include>
+    <include>
+      <name>crop_92</name>
+      <uri>model://sesame_crop</uri>
+      <pose>7.183147529663721 5.958186376045085 0 0 0 1.546672685414902</pose>
+    </include>
+    <include>
+      <name>crop_93</name>
+      <uri>model://sesame_crop</uri>
+      <pose>7.790611978725045 5.952391938287747 0 0 0 1.1225220728467251</pose>
+    </include>
+    <include>
+      <name>crop_94</name>
+      <uri>model://sesame_crop</uri>
+      <pose>8.389149489613306 5.955036883015162 0 0 0 2.409351678667845</pose>
+    </include>
+    <include>
+      <name>crop_95</name>
+      <uri>model://sesame_crop</uri>
+      <pose>9.012292853530404 5.9648703700504715 0 0 0 0.3430671482502668</pose>
+    </include>
+    <include>
+      <name>crop_96</name>
+      <uri>model://sesame_crop</uri>
+      <pose>9.631372679718764 5.996376864308384 0 0 0 0.18623442179189298</pose>
+    </include>
+    <include>
+      <name>weed_97</name>
+      <uri>model://invasive_weed</uri>
+      <pose>10.22390544185693 5.953350045069953 0 0 0 1.0824756566171754</pose>
+    </include>
+    <include>
+      <name>weed_98</name>
+      <uri>model://invasive_weed</uri>
+      <pose>10.794841642133736 5.996585792096233 0 0 0 1.492731711430326</pose>
+    </include>
+    <include>
+      <name>crop_99</name>
+      <uri>model://sesame_crop</uri>
+      <pose>11.353848559674692 5.9986799932959585 0 0 0 1.2414618016231405</pose>
+    </include>
+    <include>
+      <name>crop_100</name>
+      <uri>model://sesame_crop</uri>
+      <pose>-0.027477149829428418 7.464877419138556 0 0 0 2.086081915373335</pose>
+    </include>
+    <include>
+      <name>crop_101</name>
+      <uri>model://sesame_crop</uri>
+      <pose>0.6174464216486456 7.520856102136482 0 0 0 3.0296606473739924</pose>
+    </include>
+    <include>
+      <name>weed_102</name>
+      <uri>model://invasive_weed</uri>
+      <pose>1.1806260945110492 7.479938791876145 0 0 0 2.630468343885069</pose>
+    </include>
+    <include>
+      <name>crop_103</name>
+      <uri>model://sesame_crop</uri>
+      <pose>1.772767448944463 7.511905021424851 0 0 0 0.564303769358693</pose>
+    </include>
+    <include>
+      <name>crop_104</name>
+      <uri>model://sesame_crop</uri>
+      <pose>2.402968394456909 7.4732163057557885 0 0 0 3.087040250798626</pose>
+    </include>
+    <include>
+      <name>crop_105</name>
+      <uri>model://sesame_crop</uri>
+      <pose>3.018120761840598 7.525227667912464 0 0 0 1.6525868403131563</pose>
+    </include>
+    <include>
+      <name>crop_106</name>
+      <uri>model://sesame_crop</uri>
+      <pose>3.603452715300235 7.507039974371692 0 0 0 1.0824610260787275</pose>
+    </include>
+    <include>
+      <name>crop_107</name>
+      <uri>model://sesame_crop</uri>
+      <pose>4.178918337510194 7.453079121672207 0 0 0 0.9143917142423998</pose>
+    </include>
+    <include>
+      <name>weed_108</name>
+      <uri>model://invasive_weed</uri>
+      <pose>4.811933302500026 7.495181843908228 0 0 0 1.026280331884592</pose>
+    </include>
+    <include>
+      <name>crop_109</name>
+      <uri>model://sesame_crop</uri>
+      <pose>5.356763808056057 7.495394705507847 0 0 0 0.5215736520404415</pose>
+    </include>
+    <include>
+      <name>weed_110</name>
+      <uri>model://invasive_weed</uri>
+      <pose>5.976680589919791 7.539289725440615 0 0 0 0.524179984875032</pose>
+    </include>
+    <include>
+      <name>crop_111</name>
+      <uri>model://sesame_crop</uri>
+      <pose>6.579066148462763 7.45840412887101 0 0 0 0.4321387456027005</pose>
+    </include>
+    <include>
+      <name>weed_112</name>
+      <uri>model://invasive_weed</uri>
+      <pose>7.249924991023677 7.455139024245793 0 0 0 2.3198034588045817</pose>
+    </include>
+    <include>
+      <name>crop_113</name>
+      <uri>model://sesame_crop</uri>
+      <pose>7.817764437540001 7.522892524205229 0 0 0 0.014463825512836172</pose>
+    </include>
+    <include>
+      <name>weed_114</name>
+      <uri>model://invasive_weed</uri>
+      <pose>8.382327883132124 7.545680425611234 0 0 0 0.09048911677027811</pose>
+    </include>
+    <include>
+      <name>crop_115</name>
+      <uri>model://sesame_crop</uri>
+      <pose>9.039228387354449 7.5078612721658 0 0 0 0.43287046622653497</pose>
+    </include>
+    <include>
+      <name>crop_116</name>
+      <uri>model://sesame_crop</uri>
+      <pose>9.629360429373683 7.539867879526605 0 0 0 3.015083618451916</pose>
+    </include>
+    <include>
+      <name>crop_117</name>
+      <uri>model://sesame_crop</uri>
+      <pose>10.15847531611507 7.475317366672737 0 0 0 0.5383137460011143</pose>
+    </include>
+    <include>
+      <name>weed_118</name>
+      <uri>model://invasive_weed</uri>
+      <pose>10.834994715370483 7.4673608496282995 0 0 0 0.4792810689902448</pose>
+    </include>
+    <include>
+      <name>crop_119</name>
+      <uri>model://sesame_crop</uri>
+      <pose>11.385345745379599 7.50520093130928 0 0 0 2.2580644355701773</pose>
+    </include>
+    <include>
+      <name>crop_120</name>
+      <uri>model://sesame_crop</uri>
+      <pose>-0.04878335997424365 9.010448693810988 0 0 0 2.671382333093252</pose>
+    </include>
+    <include>
+      <name>crop_121</name>
+      <uri>model://sesame_crop</uri>
+      <pose>0.5572447555219002 8.960279828079214 0 0 0 1.1674091889215976</pose>
+    </include>
+    <include>
+      <name>crop_122</name>
+      <uri>model://sesame_crop</uri>
+      <pose>1.2195203734608935 8.966136354753647 0 0 0 1.1794959976992632</pose>
+    </include>
+    <include>
+      <name>crop_123</name>
+      <uri>model://sesame_crop</uri>
+      <pose>1.767378013530464 8.976180508277105 0 0 0 0.6956555349494036</pose>
+    </include>
+    <include>
+      <name>weed_124</name>
+      <uri>model://invasive_weed</uri>
+      <pose>2.420120972638434 9.0015034306542 0 0 0 2.250617215329379</pose>
+    </include>
+    <include>
+      <name>weed_125</name>
+      <uri>model://invasive_weed</uri>
+      <pose>2.9973949598678424 8.962936378786601 0 0 0 2.9044407695135983</pose>
+    </include>
+    <include>
+      <name>crop_126</name>
+      <uri>model://sesame_crop</uri>
+      <pose>3.5820304824269136 8.967864508671461 0 0 0 2.0733697799276705</pose>
+    </include>
+    <include>
+      <name>crop_127</name>
+      <uri>model://sesame_crop</uri>
+      <pose>4.2134745027232 8.97960606525457 0 0 0 1.3591045951671588</pose>
+    </include>
+    <include>
+      <name>crop_128</name>
+      <uri>model://sesame_crop</uri>
+      <pose>4.762280551947801 9.01275124282331 0 0 0 0.4808897634821172</pose>
+    </include>
+    <include>
+      <name>crop_129</name>
+      <uri>model://sesame_crop</uri>
+      <pose>5.356243358817734 9.020441408583899 0 0 0 2.955377575626692</pose>
+    </include>
+    <include>
+      <name>crop_130</name>
+      <uri>model://sesame_crop</uri>
+      <pose>6.025988583683253 8.981113875638718 0 0 0 0.09893108838650856</pose>
+    </include>
+    <include>
+      <name>weed_131</name>
+      <uri>model://invasive_weed</uri>
+      <pose>6.646132584377743 8.990206265304046 0 0 0 3.03632779048538</pose>
+    </include>
+    <include>
+      <name>weed_132</name>
+      <uri>model://invasive_weed</uri>
+      <pose>7.206787290722427 9.047501702218387 0 0 0 0.3194020435957445</pose>
+    </include>
+    <include>
+      <name>crop_133</name>
+      <uri>model://sesame_crop</uri>
+      <pose>7.7671880926354 9.00620187279804 0 0 0 1.521377949359655</pose>
+    </include>
+    <include>
+      <name>crop_134</name>
+      <uri>model://sesame_crop</uri>
+      <pose>8.386000563465146 9.02214984773123 0 0 0 0.8302542821700878</pose>
+    </include>
+    <include>
+      <name>crop_135</name>
+      <uri>model://sesame_crop</uri>
+      <pose>8.997132495360658 9.033272908464264 0 0 0 0.9983879782436731</pose>
+    </include>
+    <include>
+      <name>weed_136</name>
+      <uri>model://invasive_weed</uri>
+      <pose>9.558566610937586 8.989963334799512 0 0 0 1.9203219505117546</pose>
+    </include>
+    <include>
+      <name>crop_137</name>
+      <uri>model://sesame_crop</uri>
+      <pose>10.20392477048844 9.043885949649981 0 0 0 1.4376946412181817</pose>
+    </include>
+    <include>
+      <name>crop_138</name>
+      <uri>model://sesame_crop</uri>
+      <pose>10.848648144330651 8.971457317616785 0 0 0 1.5053711100915228</pose>
+    </include>
+    <include>
+      <name>crop_139</name>
+      <uri>model://sesame_crop</uri>
+      <pose>11.415682870821012 9.004688241760991 0 0 0 2.588383927302742</pose>
+    </include>
+    <include>
+      <name>crop_140</name>
+      <uri>model://sesame_crop</uri>
+      <pose>-0.049555033231554094 10.505197059696357 0 0 0 1.1720115787115006</pose>
+    </include>
+    <include>
+      <name>crop_141</name>
+      <uri>model://sesame_crop</uri>
+      <pose>0.5661882303832009 10.543264042597396 0 0 0 1.391712542844738</pose>
+    </include>
+    <include>
+      <name>crop_142</name>
+      <uri>model://sesame_crop</uri>
+      <pose>1.1943175393400842 10.528395290840901 0 0 0 1.719555177392397</pose>
+    </include>
+    <include>
+      <name>crop_143</name>
+      <uri>model://sesame_crop</uri>
+      <pose>1.8032258952737126 10.499563914357164 0 0 0 1.3342912275609695</pose>
+    </include>
+    <include>
+      <name>crop_144</name>
+      <uri>model://sesame_crop</uri>
+      <pose>2.438613046839486 10.492449032070121 0 0 0 1.5676119310924699</pose>
+    </include>
+    <include>
+      <name>crop_145</name>
+      <uri>model://sesame_crop</uri>
+      <pose>3.036660632019706 10.458020565752767 0 0 0 2.172757863308318</pose>
+    </include>
+    <include>
+      <name>crop_146</name>
+      <uri>model://sesame_crop</uri>
+      <pose>3.6146248511603036 10.546078186905243 0 0 0 2.3367750295267737</pose>
+    </include>
+    <include>
+      <name>crop_147</name>
+      <uri>model://sesame_crop</uri>
+      <pose>4.19978505608628 10.523886741931952 0 0 0 1.1644358552285996</pose>
+    </include>
+    <include>
+      <name>crop_148</name>
+      <uri>model://sesame_crop</uri>
+      <pose>4.8071670540691365 10.47602514811026 0 0 0 0.9888581083711284</pose>
+    </include>
+    <include>
+      <name>crop_149</name>
+      <uri>model://sesame_crop</uri>
+      <pose>5.4109340656421985 10.48587590203831 0 0 0 1.1938047767783178</pose>
+    </include>
+    <include>
+      <name>crop_150</name>
+      <uri>model://sesame_crop</uri>
+      <pose>5.973926829315848 10.536262735627194 0 0 0 2.6959124165532</pose>
+    </include>
+    <include>
+      <name>crop_151</name>
+      <uri>model://sesame_crop</uri>
+      <pose>6.604110256011811 10.485498320957962 0 0 0 1.07404679576121</pose>
+    </include>
+    <include>
+      <name>crop_152</name>
+      <uri>model://sesame_crop</uri>
+      <pose>7.213687031225661 10.497709532168471 0 0 0 2.7319422757334744</pose>
+    </include>
+    <include>
+      <name>crop_153</name>
+      <uri>model://sesame_crop</uri>
+      <pose>7.786596257904253 10.467933088686387 0 0 0 2.8464299393961277</pose>
+    </include>
+    <include>
+      <name>crop_154</name>
+      <uri>model://sesame_crop</uri>
+      <pose>8.41670196849218 10.452240085618945 0 0 0 0.08270902264096922</pose>
+    </include>
+    <include>
+      <name>crop_155</name>
+      <uri>model://sesame_crop</uri>
+      <pose>8.96894737764145 10.485438979741796 0 0 0 1.710194405991999</pose>
+    </include>
+    <include>
+      <name>crop_156</name>
+      <uri>model://sesame_crop</uri>
+      <pose>9.588235237078397 10.547992686548115 0 0 0 0.08004093246857662</pose>
+    </include>
+    <include>
+      <name>crop_157</name>
+      <uri>model://sesame_crop</uri>
+      <pose>10.212382727565284 10.467309362878941 0 0 0 2.4691856675777344</pose>
+    </include>
+    <include>
+      <name>crop_158</name>
+      <uri>model://sesame_crop</uri>
+      <pose>10.804756323457502 10.459280076546465 0 0 0 0.6971030290157217</pose>
+    </include>
+    <include>
+      <name>crop_159</name>
+      <uri>model://sesame_crop</uri>
+      <pose>11.377645877106435 10.498019673057083 0 0 0 3.053895126248692</pose>
+    </include>
+    <include>
+      <name>crop_160</name>
+      <uri>model://sesame_crop</uri>
+      <pose>-0.027959859374610232 11.974471097128909 0 0 0 1.4187729019738462</pose>
+    </include>
+    <include>
+      <name>crop_161</name>
+      <uri>model://sesame_crop</uri>
+      <pose>0.6205175078833656 12.0478333292375 0 0 0 1.0446424489976314</pose>
+    </include>
+    <include>
+      <name>crop_162</name>
+      <uri>model://sesame_crop</uri>
+      <pose>1.2082156359748342 12.010377338981474 0 0 0 0.14712985200520423</pose>
+    </include>
+    <include>
+      <name>weed_163</name>
+      <uri>model://invasive_weed</uri>
+      <pose>1.7866850581478904 12.01001178227036 0 0 0 2.320745893648045</pose>
+    </include>
+    <include>
+      <name>crop_164</name>
+      <uri>model://sesame_crop</uri>
+      <pose>2.413467249568482 12.012867207409078 0 0 0 2.714940404323488</pose>
+    </include>
+    <include>
+      <name>crop_165</name>
+      <uri>model://sesame_crop</uri>
+      <pose>3.0236936033499897 11.979220460492277 0 0 0 2.2028662093582008</pose>
+    </include>
+    <include>
+      <name>crop_166</name>
+      <uri>model://sesame_crop</uri>
+      <pose>3.604201421832051 12.045630191095869 0 0 0 1.84596443171818</pose>
+    </include>
+    <include>
+      <name>crop_167</name>
+      <uri>model://sesame_crop</uri>
+      <pose>4.226149965998888 11.972162916338986 0 0 0 2.735834084705389</pose>
+    </include>
+    <include>
+      <name>crop_168</name>
+      <uri>model://sesame_crop</uri>
+      <pose>4.836703468009512 12.016271070736968 0 0 0 0.6972624835927693</pose>
+    </include>
+    <include>
+      <name>weed_169</name>
+      <uri>model://invasive_weed</uri>
+      <pose>5.417965032670549 12.01026536984697 0 0 0 1.1456172196479462</pose>
+    </include>
+    <include>
+      <name>crop_170</name>
+      <uri>model://sesame_crop</uri>
+      <pose>6.012021861821723 11.987786630274561 0 0 0 0.34239574863660505</pose>
+    </include>
+    <include>
+      <name>crop_171</name>
+      <uri>model://sesame_crop</uri>
+      <pose>6.585249538230326 12.037515244679515 0 0 0 0.654618748294685</pose>
+    </include>
+    <include>
+      <name>crop_172</name>
+      <uri>model://sesame_crop</uri>
+      <pose>7.229479260987711 12.01470979203407 0 0 0 2.7594055284327923</pose>
+    </include>
+    <include>
+      <name>crop_173</name>
+      <uri>model://sesame_crop</uri>
+      <pose>7.779649022012877 11.995184467294184 0 0 0 2.3214231928156557</pose>
+    </include>
+    <include>
+      <name>crop_174</name>
+      <uri>model://sesame_crop</uri>
+      <pose>8.420643751512518 11.959761142904535 0 0 0 0.42574750823176416</pose>
+    </include>
+    <include>
+      <name>crop_175</name>
+      <uri>model://sesame_crop</uri>
+      <pose>8.971310731755674 12.003399398794508 0 0 0 0.9724426980753288</pose>
+    </include>
+    <include>
+      <name>crop_176</name>
+      <uri>model://sesame_crop</uri>
+      <pose>9.61868990770288 12.047748118720374 0 0 0 0.9670143968161767</pose>
+    </include>
+    <include>
+      <name>crop_177</name>
+      <uri>model://sesame_crop</uri>
+      <pose>10.20721648955359 12.047630065947706 0 0 0 0.6752885174911826</pose>
+    </include>
+    <include>
+      <name>crop_178</name>
+      <uri>model://sesame_crop</uri>
+      <pose>10.798867201701295 11.957083931286624 0 0 0 2.4465754999253924</pose>
+    </include>
+    <include>
+      <name>crop_179</name>
+      <uri>model://sesame_crop</uri>
+      <pose>11.429725541625519 12.017759299640172 0 0 0 0.8652610312137603</pose>
+    </include>
+    <include>
+      <name>crop_180</name>
+      <uri>model://sesame_crop</uri>
+      <pose>-0.018707793776440156 13.472683400609755 0 0 0 1.6832983475133763</pose>
+    </include>
+    <include>
+      <name>crop_181</name>
+      <uri>model://sesame_crop</uri>
+      <pose>0.5706978294466812 13.516794258072139 0 0 0 2.6831330310197345</pose>
+    </include>
+    <include>
+      <name>crop_182</name>
+      <uri>model://sesame_crop</uri>
+      <pose>1.1733376675093254 13.473827081976044 0 0 0 2.1740517685752976</pose>
+    </include>
+    <include>
+      <name>crop_183</name>
+      <uri>model://sesame_crop</uri>
+      <pose>1.7511600091732347 13.498535323201768 0 0 0 1.882706443227661</pose>
+    </include>
+    <include>
+      <name>crop_184</name>
+      <uri>model://sesame_crop</uri>
+      <pose>2.390887779775747 13.495470183417535 0 0 0 0.21017694891326</pose>
+    </include>
+    <include>
+      <name>crop_185</name>
+      <uri>model://sesame_crop</uri>
+      <pose>2.957714335685833 13.461326781524116 0 0 0 1.425725859367119</pose>
+    </include>
+    <include>
+      <name>crop_186</name>
+      <uri>model://sesame_crop</uri>
+      <pose>3.6307758713214167 13.47566576351167 0 0 0 0.20690819177111422</pose>
+    </include>
+    <include>
+      <name>crop_187</name>
+      <uri>model://sesame_crop</uri>
+      <pose>4.152343657484244 13.452842703490429 0 0 0 2.2886174366444294</pose>
+    </include>
+    <include>
+      <name>weed_188</name>
+      <uri>model://invasive_weed</uri>
+      <pose>4.822254253064498 13.477091794190676 0 0 0 1.9364779399736967</pose>
+    </include>
+    <include>
+      <name>crop_189</name>
+      <uri>model://sesame_crop</uri>
+      <pose>5.356503894067271 13.503119370829493 0 0 0 2.916500711012119</pose>
+    </include>
+    <include>
+      <name>crop_190</name>
+      <uri>model://sesame_crop</uri>
+      <pose>5.966620098286319 13.45506403867547 0 0 0 0.3063290466674835</pose>
+    </include>
+    <include>
+      <name>crop_191</name>
+      <uri>model://sesame_crop</uri>
+      <pose>6.567156523190234 13.474888965618485 0 0 0 1.1942850829081002</pose>
+    </include>
+    <include>
+      <name>crop_192</name>
+      <uri>model://sesame_crop</uri>
+      <pose>7.21417008504744 13.484152085053765 0 0 0 1.2028245875085568</pose>
+    </include>
+    <include>
+      <name>weed_193</name>
+      <uri>model://invasive_weed</uri>
+      <pose>7.809414923687807 13.537151406236545 0 0 0 2.273940581243198</pose>
+    </include>
+    <include>
+      <name>crop_194</name>
+      <uri>model://sesame_crop</uri>
+      <pose>8.358516931408111 13.536008611373038 0 0 0 2.035715147404986</pose>
+    </include>
+    <include>
+      <name>weed_195</name>
+      <uri>model://invasive_weed</uri>
+      <pose>9.007203607836937 13.495215232700383 0 0 0 0.8043541499527045</pose>
+    </include>
+    <include>
+      <name>crop_196</name>
+      <uri>model://sesame_crop</uri>
+      <pose>9.633827680651326 13.495478959076625 0 0 0 1.2748421691571883</pose>
+    </include>
+    <include>
+      <name>crop_197</name>
+      <uri>model://sesame_crop</uri>
+      <pose>10.203012672923812 13.497645019774287 0 0 0 0.29310034841722366</pose>
+    </include>
+    <include>
+      <name>crop_198</name>
+      <uri>model://sesame_crop</uri>
+      <pose>10.80642221275223 13.490941014604344 0 0 0 2.76574717215512</pose>
+    </include>
+    <include>
+      <name>crop_199</name>
+      <uri>model://sesame_crop</uri>
+      <pose>11.392394346836365 13.454852851534302 0 0 0 2.080688278208728</pose>
+    </include>
+  </world>
+</sdf>

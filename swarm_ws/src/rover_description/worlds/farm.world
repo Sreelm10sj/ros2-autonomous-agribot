@@ -1,0 +1,33 @@
+<?xml version="1.0" ?>
+<sdf version="1.6">
+  <world name="agricultural_field">
+    <include>
+      <uri>model://sun</uri>
+    </include>
+    <include>
+      <uri>model://ground_plane</uri>
+    </include>
+
+    <include>
+      <name>crop_1</name>
+      <uri>model://sesame_crop</uri>
+      <pose>2 1 0 0 0 0</pose>
+    </include>
+    <include>
+      <name>crop_2</name>
+      <uri>model://sesame_crop</uri>
+      <pose>3 1 0 0 0 0</pose>
+    </include>
+    <include>
+      <name>weed_1</name>
+      <uri>model://invasive_weed</uri>
+      <pose>4 1 0 0 0 0</pose>
+    </include>
+    <include>
+      <name>crop_3</name>
+      <uri>model://sesame_crop</uri>
+      <pose>5 1 0 0 0 0</pose>
+    </include>
+
+  </world>
+</sdf>
