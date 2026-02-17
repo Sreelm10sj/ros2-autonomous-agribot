@@ -1,0 +1,7 @@
+path: D:\YOLO
+train: dataset/train/images
+val: dataset/val/images
+test: dataset/test/images
+
+nc: 2
+names: ['crop', 'weed']
